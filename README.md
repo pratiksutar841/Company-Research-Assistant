@@ -1,5 +1,8 @@
 # AI Company Research Assistant
 
+🚀 **Live Web Application:** [https://company-research-assistant-azure.vercel.app](https://company-research-assistant-azure.vercel.app)
+⚙️ **Backend API Service:** [https://company-research-assistant-0m4y.onrender.com](https://company-research-assistant-0m4y.onrender.com)
+
 A production-quality, high-profile automated research application. Users enter a company name or website URL, and the platform discovers and recursively crawls corporate pages, scrapes Serper.dev knowledge entries, reads current news indices, parses competitors, streams an AI-synthesized intelligence report via OpenRouter, exports a ReportLab PDF, and uploads reports directly to Discord.
 
 ## Project Structure
