@@ -1,0 +1,22 @@
+# Python environment
+backend/venv/
+backend/.venv/
+**/__pycache__/
+**/*.pyc
+backend/settings.json
+
+# Next.js Node build artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment secrets (CRITICAL: Do not commit keys)
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
